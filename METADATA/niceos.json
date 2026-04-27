@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-cachetools:python3-cachetools:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-wheel"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/cachetools@5.5.0",
+    "purl_rpm": "pkg:rpm/python3-cachetools@5.5.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "cachetools",
+      "version": "5.5.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5d7e4e75dc5e59803d7ccb08c34444254cb3c5bfab49b70eeb75601eb3b80fd6",
+  "metadata_format": 2,
+  "package_dir": "python3-cachetools",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-cachetools.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "cachetools-5.5.0.tar.gz",
+        "gost12": "5bd9343d0217f61612c051c95c7a40b9e433496bbfd4205e2f7ddbd8e5894ea9",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "cachetools-5.5.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/c3/38/a0f315319737ecf45b4319a8cd1f3a908e29d9277b46942263292115eee7/cachetools-5.5.0.tar.gz",
+        "sha256": "2cc24fb4cbe39633fb7badd9db9ca6295d766d9c2995f245725a46715d050f2a",
+        "size": 27661,
+        "token": "https://files.pythonhosted.org/packages/c3/38/a0f315319737ecf45b4319a8cd1f3a908e29d9277b46942263292115eee7/cachetools-5.5.0.tar.gz",
+        "wanted": "cachetools-5.5.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.5.0-1",
+    "gost12": "8fe2c8d3894fdd22d94c990524a9c05e7e071c99b19068a4c8ee5b155ab35fa3",
+    "license": "MIT",
+    "name_tag": "python3-cachetools",
+    "preprocessed_sha256": "73126c5011167ac3d86c571ff26dcbc8314986040fe5d32870d5224665be2610",
+    "release": "1",
+    "sha256": "e8e623fae989affbde8669e4434a3e0ef9e0c3f302721b0b9207eb5df0329322",
+    "summary": "Cache utilities for Python 3",
+    "url": "https://pypi.python.org/pypi/cachetools",
+    "version": "5.5.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}

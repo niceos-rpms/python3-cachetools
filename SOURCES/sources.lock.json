@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "cachetools-5.5.0.tar.gz",
+      "gost12": "5bd9343d0217f61612c051c95c7a40b9e433496bbfd4205e2f7ddbd8e5894ea9",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "cachetools-5.5.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/c3/38/a0f315319737ecf45b4319a8cd1f3a908e29d9277b46942263292115eee7/cachetools-5.5.0.tar.gz",
+      "sha256": "2cc24fb4cbe39633fb7badd9db9ca6295d766d9c2995f245725a46715d050f2a",
+      "size": 27661,
+      "token": "https://files.pythonhosted.org/packages/c3/38/a0f315319737ecf45b4319a8cd1f3a908e29d9277b46942263292115eee7/cachetools-5.5.0.tar.gz",
+      "wanted": "cachetools-5.5.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-cachetools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.5.0-1",
+    "name": "python3-cachetools",
+    "release": "1",
+    "version": "5.5.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-cachetools.spec",
+    "gost12": "8fe2c8d3894fdd22d94c990524a9c05e7e071c99b19068a4c8ee5b155ab35fa3",
+    "preprocessed_sha256": "73126c5011167ac3d86c571ff26dcbc8314986040fe5d32870d5224665be2610",
+    "sha256": "e8e623fae989affbde8669e4434a3e0ef9e0c3f302721b0b9207eb5df0329322"
+  }
+}

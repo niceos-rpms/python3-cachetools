@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/cachetools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-cachetools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cachetools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.5.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e8e623fae989affbde8669e4434a3e0ef9e0c3f302721b0b9207eb5df0329322"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5d7e4e75dc5e59803d7ccb08c34444254cb3c5bfab49b70eeb75601eb3b80fd6"
+        }
+      ],
+      "purl": "pkg:rpm/python3-cachetools@5.5.0-1",
+      "type": "library",
+      "version": "5.5.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2cc24fb4cbe39633fb7badd9db9ca6295d766d9c2995f245725a46715d050f2a"
+        }
+      ],
+      "name": "cachetools-5.5.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/c3/38/a0f315319737ecf45b4319a8cd1f3a908e29d9277b46942263292115eee7/cachetools-5.5.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cachetools-5.5.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "cachetools",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-cachetools"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cachetools"
+        }
+      ],
+      "purl": "pkg:pypi/cachetools@5.5.0",
+      "type": "library",
+      "version": "5.5.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/cachetools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-cachetools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-cachetools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.5.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e8e623fae989affbde8669e4434a3e0ef9e0c3f302721b0b9207eb5df0329322"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5d7e4e75dc5e59803d7ccb08c34444254cb3c5bfab49b70eeb75601eb3b80fd6"
+        }
+      ],
+      "purl": "pkg:rpm/python3-cachetools@5.5.0-1",
+      "type": "library",
+      "version": "5.5.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
